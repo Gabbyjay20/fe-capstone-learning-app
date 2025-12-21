@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="LearnHub Academy — expert-led online courses to help you learn new skills and advance your career.">
+    <title>LearnHub Academy</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- NAVBAR -->
+    <header class="navbar" role="banner">
+        <div class="container navbar__inner">
+            <a class="logo" href="#home">LearnHub <span>Academy</span></a>
+
+            <nav class="nav" aria-label="Primary">
+                <button id="menu-btn" class="nav__toggle" aria-controls="nav-links" aria-expanded="false" type="button">
+                    <span class="nav__toggle-icon" aria-hidden="true">☰</span>
+                    <span class="sr-only">Open menu</span>
+                </button>
+
+                <ul id="nav-links" class="nav__links">
+                    <li><a class="nav__link" href="#home">Home</a></li>
+                    <li><a class="nav__link" href="#courses">Courses</a></li>
+                    <li><a class="nav__link" href="#enroll">Enroll</a></li>
+                    <li><a class="nav__link" href="#about">About</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+
+        <!-- HERO -->
+        <section id="home" class="hero">
+            <div class="container hero__inner">
+                <div class="hero__content">
+                    <p class="badge">Trusted by learners worldwide</p>
+                    <h1>Learn new skills. Build real projects. Level up your career.</h1>
+                    <p class="hero__subtitle">Expert-led courses in web development, marketing, and design—built for
+                        beginners and busy professionals.</p>
+
+                    <div class="hero__actions">
+                        <a href="#courses" class="btn btn--primary">Browse Courses</a>
+                        <a href="#enroll" class="btn btn--ghost">Enroll Now</a>
+                    </div>
+
+                    <dl class="hero__stats" aria-label="Highlights">
+                        <div class="stat">
+                            <dt>3</dt>
+                            <dd>Career tracks</dd>
+                        </div>
+                        <div class="stat">
+                            <dt>Beginner</dt>
+                            <dd>Friendly</dd>
+                        </div>
+                        <div class="stat">
+                            <dt>100%</dt>
+                            <dd>Online</dd>
+                        </div>
+                    </dl>
+                </div>
+
+                <div class="hero__card" aria-hidden="true">
+                    <div class="hero__card-top">
+                        <span class="dot dot--red"></span>
+                        <span class="dot dot--yellow"></span>
+                        <span class="dot dot--green"></span>
+                    </div>
+                    <div class="hero__card-body">
+                        <p class="hero__card-title">Next cohort starts soon</p>
+                        <p class="hero__card-text">Enroll today to secure your spot and get learning resources
+                            instantly.</p>
+                        <div class="hero__card-progress">
+                            <span class="hero__card-progress-bar"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- COURSES -->
+        <section id="courses" class="section">
+            <div class="container">
+                <header class="section__header">
+                    <h2>Our Courses</h2>
+                    <p class="section__lead">Choose a track and start learning with structured lessons and hands-on
+                        practice.</p>
+                </header>
+
+                <div class="course-container">
+                    <article class="course-card">
+                        <div class="course-card__icon" aria-hidden="true">⌘</div>
+                        <h3>Web Development</h3>
+                        <p>Learn HTML, CSS, and JavaScript from scratch and build responsive websites.</p>
+                        <ul class="course-card__list">
+                            <li>Modern HTML & semantics</li>
+                            <li>Responsive CSS layouts</li>
+                            <li>JavaScript fundamentals</li>
+                        </ul>
+                    </article>
+
+                    <article class="course-card">
+                        <div class="course-card__icon" aria-hidden="true">◎</div>
+                        <h3>Digital Marketing</h3>
+                        <p>Master social media, content strategy, and practical online advertising skills.</p>
+                        <ul class="course-card__list">
+                            <li>Content & brand strategy</li>
+                            <li>Social media growth</li>
+                            <li>Campaign basics</li>
+                        </ul>
+                    </article>
+
+                    <article class="course-card">
+                        <div class="course-card__icon" aria-hidden="true">✦</div>
+                        <h3>UI/UX Design</h3>
+                        <p>Create beautiful, user-friendly interfaces with best practices and real examples.</p>
+                        <ul class="course-card__list">
+                            <li>Design principles</li>
+                            <li>Wireframes to UI</li>
+                            <li>Usability thinking</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ENROLL -->
+        <section id="enroll" class="section">
+            <div class="container">
+                <header class="section__header">
+                    <h2>Enroll Now</h2>
+                    <p class="section__lead">Submit your details and we’ll reach out with next steps.</p>
+                </header>
+
+                <form id="enroll-form" class="card" novalidate>
+                    <div class="field">
+                        <label class="field__label" for="fullName">Full Name</label>
+                        <input id="fullName" name="fullName" type="text" autocomplete="name" placeholder="Jane Doe"
+                            required>
+                    </div>
+
+                    <div class="field">
+                        <label class="field__label" for="email">Email Address</label>
+                        <input id="email" name="email" type="email" autocomplete="email" placeholder="jane@example.com"
+                            required>
+                    </div>
+
+                    <div class="field">
+                        <label class="field__label" for="course">Select Course</label>
+                        <select id="course" name="course" required>
+                            <option value="">Select Course</option>
+                            <option value="Web Development">Web Development</option>
+                            <option value="Digital Marketing">Digital Marketing</option>
+                            <option value="UI/UX Design">UI/UX Design</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn btn--primary btn--full">Submit</button>
+                    <p id="form-message" class="form-message" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section id="about" class="section">
+            <div class="container">
+                <header class="section__header">
+                    <h2>About LearnHub Academy</h2>
+                    <p class="section__lead">We focus on clarity, practice, and outcomes—so you can learn faster and
+                        retain more.</p>
+                </header>
+
+                <div class="about">
+                    <div class="about__card card">
+                        <h3>Practical learning</h3>
+                        <p>Short lessons, real examples, and project-based practice to help you build confidence.</p>
+                    </div>
+                    <div class="about__card card">
+                        <h3>Beginner-friendly</h3>
+                        <p>Clear explanations and curated tracks designed for learners starting from zero.</p>
+                    </div>
+                    <div class="about__card card">
+                        <h3>Mobile-ready</h3>
+                        <p>A responsive experience that works smoothly across devices for learning on the go.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer>
+            <div class="container footer__inner">
+                <p>© 2025 LearnHub Academy. All rights reserved.</p>
+                <a class="footer__link" href="#home">Back to top</a>
+            </div>
+        </footer>
+
+    </main>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
