@@ -1,3 +1,4 @@
+
 # LearnHub Academy (React + API)
 
 ## Project Overview
@@ -45,3 +46,4 @@ npm run preview
 ## Legacy Version
 
 Your earlier plain HTML/CSS/JS implementation was moved into [`legacy/`](legacy/index.html:1).
+
